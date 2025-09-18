@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mother-container">
+
+        <div class="container">
+            <h2>📝 Word Checker</h2>
+            <textarea name="" id="character" onkeyup="count()"
+                placeholder="Start typing..."></textarea>
+
+            <div class="stat-box"><span id="num">0</span> Words</div>
+            <button type="button" onclick="resetText()">Reset</button>
+        </div>
+
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
